@@ -8,13 +8,13 @@ const malayalam = Noto_Sans_Malayalam({ variable: "--font-malayalam", subsets: [
 
 export const metadata: Metadata = {
   title: "Manakottukavu | Sacred Renewal",
-  description: "Support the sacred renovation of Manakottukavu in Mullurkara, Kerala, and discover temple offerings.",
+  description: "Support the sacred renovation of Manakottukavu in Mullurkkara, Kerala, and discover temple offerings.",
   openGraph: {
     title: "Manakottukavu — Sacred Renewal",
-    description: "A shared act of devotion in Mullurkara, Kerala.",
+    description: "A shared act of devotion in Mullurkkara, Kerala.",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Manakottukavu sacred renovation" }],
   },
-  twitter: { card: "summary_large_image", title: "Manakottukavu — Sacred Renewal", description: "A shared act of devotion in Mullurkara, Kerala.", images: ["/og.png"] },
+  twitter: { card: "summary_large_image", title: "Manakottukavu — Sacred Renewal", description: "A shared act of devotion in Mullurkkara, Kerala.", images: ["/og.png"] },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

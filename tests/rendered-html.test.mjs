@@ -18,6 +18,10 @@ test("server-renders the Manakottukavu site", async () => {
   assert.match(html, /Sacred Renewal/);
   assert.match(html, /Support renovation/);
   assert.match(html, /Pushpanjali/);
-  assert.match(html, /Mullurkara/);
+  assert.match(html, /Mullurkkara/);
+  assert.match(html, /മുള്ളൂർക്കര/);
+  assert.match(html, /Gallery/);
+  assert.match(html, /Facebook/);
+  assert.doesNotMatch(html, /Google rating|4\.8|10\.676|76\.260/);
   assert.doesNotMatch(html, /codex-preview|SkeletonPreview|react-loading-skeleton/);
 });
